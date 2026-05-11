@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — David dev</title>
+  <meta name="description" content="Get in touch with Exhibit Studio." />
+
+  <!--
+Tooplate 2160 Exhibit Studio
+https://www.tooplate.com/view/2160-exhibit-studio
+Free HTML CSS Template
+-->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="tooplate-exhibit-style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════════════════════════
+       NAVIGATION
+       ═══════════════════════════════════════════════════════════════ -->
+  <nav class="site-nav" role="navigation" aria-label="Main">
+
+    <div class="nav__bar">
+      <!-- ↓ EDIT: Your studio / brand name -->
+      <a href="index.html" class="nav__wordmark">David<span>/ dev</span></a>
+
+      <ul class="nav__links">
+        <li><a href="index.html">Gallery</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" class="nav__link--active">Contact</a></li>
+      </ul>
+
+      <button
+        class="nav__hamburger"
+        id="js-hamburger"
+        aria-label="Open menu"
+        aria-expanded="false"
+        aria-controls="js-mobile-menu"
+      >
+        <span class="nav__hamburger-line"></span>
+        <span class="nav__hamburger-line"></span>
+        <span class="nav__hamburger-line"></span>
+      </button>
+    </div>
+
+    <ul class="nav__mobile-menu" id="js-mobile-menu" aria-hidden="true">
+      <li><a href="index.html">Gallery</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html" class="nav__link--active">Contact</a></li>
+    </ul>
+
+  </nav>
+
+
+  <!-- ═══════════════════════════════════════════════════════════════
+       HERO
+       ═══════════════════════════════════════════════════════════════ -->
+  <header class="page-hero">
+    <p class="page-hero__tag">Feel free to contact</p>
+    <!-- ↓ EDIT: Your contact page headline -->
+    <h1 class="page-hero__title">Let's <strong>work together</strong></h1>
+  </header>
+
+
+  <!-- ═══════════════════════════════════════════════════════════════
+       CONTACT CONTENT
+       ═══════════════════════════════════════════════════════════════ -->
+  <main class="contact-body">
+
+    <div class="contact-grid">
+
+      <!-- ── Contact Form ──────────────────────────────────────── -->
+      <div class="contact-form-wrap">
+
+        <h2 class="contact-form__heading">Message Me</h2>
+        
+        <form id="js-contact-form" novalidate>
+
+          <div class="form-row">
+            <!-- Name -->
+            <div class="form-field">
+              <label class="form-label" for="field-name">
+                Name <span class="required" aria-hidden="true">*</span>
+              </label>
+              <input
+                type="text"
+                id="field-name"
+                name="name"
+                class="form-input"
+                placeholder="Your name"
+                autocomplete="name"
+                required
+              />
+              <span class="field-error" id="err-name">Please enter your name.</span>
+            </div>
+
+            <!-- Email -->
+            <div class="form-field">
+              <label class="form-label" for="field-email">
+                Email <span class="required" aria-hidden="true">*</span>
+              </label>
+              <input
+                type="email"
+                id="nameInput"
+                name="email"
+                class="form-input"
+                placeholder="your@email.com"
+                autocomplete="email"
+                required
+                onclick="updateLink()"
+              />
+              <span class="field-error" id="err-email">Please enter a valid email address.</span>
+            </div>
+          </div>
+
+          <!-- Subject / enquiry type -->
+          
+
+          <!-- Message -->
+          <div class="form-field">
+            <label class="form-label" for="field-message">
+              Message <span class="required" aria-hidden="true">*</span>
+            </label>
+            <textarea
+              id="MessageInput" 
+              name="message"
+              class="form-textarea"
+              placeholder="Tell me about your project, timeline, and any other relevant details…"
+              required onclick="updateLink()"
+            ></textarea>
+            <span class="field-error" id="err-message">Please write a message.</span>
+          </div>
+
+          <!-- Submit -->
+          <div class="form-submit">
+            <a href="mailto:xozodave@gmail.com" target="_blank" class="btn-submit" id="gmailLink">
+              Send message
+            </a>
+            <p class="form-note">
+              * Required fields. Your information is never shared with third parties.
+            </p>
+          </div>
+
+          
+
+        </form>
+
+      </div><!-- /contact-form-wrap -->
+
+
+      <!-- ── Sidebar info ──────────────────────────────────────── -->
+      <aside class="contact-info" aria-label="Contact information">
+
+        <!-- Availability -->
+        <div class="contact-info__section">
+          <p class="contact-info__label">Availability</p>
+          <!-- ↓ EDIT: Toggle the dot to red (#e74c3c) and change text when unavailable -->
+          <div class="availability">
+            <span class="availability__dot"></span>
+            Available for new projects
+          </div>
+        </div>
+
+        <!-- Direct email -->
+        <div class="contact-info__section">
+          <p class="contact-info__label">Email</p>
+          <!-- ↓ EDIT: Replace with your email address -->
+          <a href="mailto:xozodave@gmail.com" class="contact-info__link">
+            xozodave@gmail.com
+          </a>
+        </div>
+
+        <!--contact-->
+        <div class="contact-info__section">
+          <p class="contact-info__label">Email</p>
+          <!-- ↓ EDIT: Replace with your email address -->
+          <a href="tel:+2348168715021" class="contact-info__link">
+            Call Me
+          </a>
+        </div>
+        <!-- Based in -->
+        <div class="contact-info__section">
+          <p class="contact-info__label">Based in</p>
+          <!-- ↓ EDIT: Your location(s) -->
+          <p class="contact-info__value">
+           Lagos, Nigeria<br>
+            
+          </p>
+        </div>
+
+        <!-- Social links -->
+        <div class="contact-info__section">
+          <p class="contact-info__label">Social</p>
+          <div class="social-links">
+
+            <!-- ↓ EDIT: Replace href values with your actual social URLs -->
+          
+            
+            <a href="https://www.facebook.com/profile.php?id=61583982790510/" target="_blank" rel="noopener" class="social-link">
+              <span class="social-link__platform">Facebook</span>
+            David Chibusor
+            </a>
+
+          </div>
+        </div>
+
+        
+
+      </aside><!-- /contact-info -->
+
+    </div><!-- /contact-grid -->
+
+  </main>
+
+
+  <!-- ═══════════════════════════════════════════════════════════════
+       FOOTER
+       ═══════════════════════════════════════════════════════════════ -->
+  <footer class="site-footer">
+        <div>
+      <!-- ↓ EDIT: Replace with your name / studio -->
+      <p class="footer__brand">David<span>Dev</span></p>
+      <p class="footer__credit">
+        <a href="./cv.docx" download="Daviddev circullum vitae"  target="_blank" >Download CV</a>.<br>
+        
+      </p>
+    </div>
+    <ul class="footer__nav">
+      <li><a href="index.html">Gallery</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </footer>
+
+
+  <!-- ═══════════════════════════════════════════════════════════════
+       JAVASCRIPT — Hamburger + Form validation
+       ═══════════════════════════════════════════════════════════════ -->
+  <script src="tooplate-exhibit-script.js"></script>
+<script>
+   function updateLink(){
+     const name =document.getElementById('nameInput').value;
+      const message = document.getElementById ('messageInput').value;
+
+       const myEmail = "xozodave@gmail.com";
+        const Subject =encodeURIComponent ("Message from" + name );
+        const body= encodeURIComponent ("Hello,my name is" + name  + message );
+         const finalUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${myEmail}&su=${subject}&body = ${body}`;
+         document.getElementById('gmailLink').href=finalUrl
+   }
+   updateLink();
+</script>
+</body>
+</html>

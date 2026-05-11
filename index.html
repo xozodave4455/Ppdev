@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daviddev</title>
+  <meta name="description" content="A minimalist photography portfolio gallery template." />
+
+  <!--
+Tooplate 2160 Exhibit Studio
+https://www.tooplate.com/view/2160-exhibit-studio
+Free HTML CSS Template
+-->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="tooplate-exhibit-style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════════════════════════
+       NAVIGATION
+       ═══════════════════════════════════════════════════════════════ -->
+  <nav class="site-nav" role="navigation" aria-label="Main">
+
+    <div class="nav__bar">
+
+      <!-- ↓ EDIT: Replace with your name or studio name -->
+      <a href="index.html" class="nav__wordmark">David<span>Dev</span></a>
+
+      <!-- ↓ EDIT: Desktop links (visible ≥680px) -->
+      <ul class="nav__links">
+        <li><a href="index.html" class="nav__link--active">Gallery</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <!-- Hamburger — visible on mobile only, controlled by JS -->
+      <button
+        class="nav__hamburger"
+        id="js-hamburger"
+        aria-label="Open menu"
+        aria-expanded="false"
+        aria-controls="js-mobile-menu"
+      >
+        <span class="nav__hamburger-line"></span>
+        <span class="nav__hamburger-line"></span>
+        <span class="nav__hamburger-line"></span>
+      </button>
+
+    </div><!-- /nav__bar -->
+
+    <!-- ↓ EDIT: Mobile menu links (visible <680px, toggled by hamburger) -->
+    <ul class="nav__mobile-menu" id="js-mobile-menu" aria-hidden="true">
+      <li><a href="index.html" class="nav__link--active">Gallery</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+
+  </nav>
+
+
+  <!-- ═══════════════════════════════════════════════════════════════
+       HERO
+       ═══════════════════════════════════════════════════════════════ -->
+  <header class="site-hero">
+
+    <!-- ↓ EDIT: Your gallery category / series name -->
+    <p class="hero__tag">Website Development</p>
+
+    <!-- ↓ EDIT: Your gallery headline -->
+    <h1 class="hero__title">
+      A passionate website developer&amp;<br><strong>Frontend-Developer</strong>
+    </h1>
+
+    <div class="hero__meta">
+      <!-- ↓ EDIT: Update the photo count to match your gallery -->
+      
+      <div class="hero__rule" aria-hidden="true"></div>
+      <!-- ↓ EDIT: A one-line description of your gallery series -->
+      <p class="hero__desc">Detailed-oriented Website developer and Designer.Passionate about clean code,responsive designs,and hardware-level problem-solving.</p>
+    </div>
+
+  </header>
+
+
+  <!-- ═══════════════════════════════════════════════════════════════
+       FILTER BAR  (optional — delete this section if not needed)
+       ═══════════════════════════════════════════════════════════════ -->
+  <div class="gallery-filter-wrap">
+    <div class="gallery-filter" role="toolbar" aria-label="Filter gallery">
+
+      <!-- ↓ EDIT: Add or remove filter buttons to match your categories.
+                The "All" button shows all items; the others filter by
+                the data-filter attribute on each .gallery__item below. -->
+      <button class="filter__btn is-active" data-filter="all">Our works</button>
+      
+    </div>
+  </div>
+
+
+  <!-- ═══════════════════════════════════════════════════════════════
+       MASONRY GALLERY
+       ─────────────────────────────────────────────────────────────
+       HOW TO ADD PHOTOS:
+       1. Copy one <div class="gallery__item"> block below.
+       2. Replace the src="..." with your image path.
+       3. Replace data-full="..." with a high-res path for the lightbox.
+       4. Update data-title and data-meta to your caption text.
+       5. Set data-category to one of your filter names (e.g. "portrait").
+       ─────────────────────────────────────────────────────────────
+       NOTE: The CSS column masonry needs images of VARYING heights
+       for the best visual result. Mix portrait & landscape shots.
+       ═══════════════════════════════════════════════════════════════ -->
+  <main class="gallery" id="js-gallery" aria-label="Photo gallery">
+
+
+    <!-- ─── PHOTO 1 ───────────────────────────────────────────── -->
+    <div class="gallery__item" data-category="portrait"
+         data-full="images/tooplate-exhibit-01.jpg"
+         data-title="Golden Hour"
+         data-meta="Tuscany, Italy · 2024">
+
+      <!-- ↓ EDIT: Replace src with your thumbnail image -->
+      <img
+        src="dataplusscreenshot.jpg"
+        width="600"
+        height="900"
+        alt="A portrait captured in golden hour light"
+        class="gallery__image"
+        loading="lazy"
+      />
+
+      <div class="gallery__caption">
+        <span class="gallery__caption-title">Website Development</span>
+        <span class="gallery__caption-meta">Landing page for business</span>
+      </div>
+
+      <div class="gallery__expand-icon" aria-hidden="true">
+        <svg viewBox="0 0 12 12" stroke-width="1.5"><path d="M1 4V1h3M8 1h3v3M11 8v3H8M4 11H1V8"/></svg>
+      </div>
+
+    </div><!-- /PHOTO 1 -->
+
+
+    <!-- ─── PHOTO 2 ───────────────────────────────────────────── -->
+    <!-- ─── PHOTO 3 ───────────────────────────────────────────── -->
+    <div class="gallery__item" data-category="urban"
+         data-full="images/tooplate-exhibit-03.jpg"
+         data-title="Steel & Glass"
+         data-meta="New York, USA · 2024">
+
+      <img
+        src="catalogz.jpg"
+        width="600"
+        height="800"
+        alt="Urban architecture reflecting steel and glass"
+        class="gallery__image"
+        loading="lazy"
+      />
+
+      <div class="gallery__caption">
+        <span class="gallery__caption-title">Video integration system</span>
+        <span class="gallery__caption-meta">api calling for a movie website get real time movie with our trusted backend</span>
+      </div>
+
+      <div class="gallery__expand-icon" aria-hidden="true">
+        <svg viewBox="0 0 12 12" stroke-width="1.5"><path d="M1 4V1h3M8 1h3v3M11 8v3H8M4 11H1V8"/></svg>
+      </div>
+
+    </div><!-- /PHOTO 3 -->
+
+
+    <!-- ─── PHOTO 4 ───────────────────────────────────────────── -->
+    <div class="gallery__item" data-category="nature"
+         data-full="images/tooplate-exhibit-04.jpg"
+         data-title="Forest Floor"
+         data-meta="Pacific Northwest · 2023">
+
+      <img
+        src="zay.jpg"
+        width="600"
+        height="400"
+        alt="Sunlight filtering through a dense forest floor"
+        class="gallery__image"
+        loading="lazy"
+      />
+
+      <div class="gallery__caption">
+        <span class="gallery__caption-title">e-commerce</span>
+        <span class="gallery__caption-meta">store management website for business</span>
+      </div>
+
+      <div class="gallery__expand-icon" aria-hidden="true">
+        <svg viewBox="0 0 12 12" stroke-width="1.5"><path d="M1 4V1h3M8 1h3v3M11 8v3H8M4 11H1V8"/></svg>
+      </div>
+
+    </div><!-- /PHOTO 4 -->
+
+
+    <!-- ─── PHOTO 5 ───────────────────────────────────────────── -->
+    <div class="gallery__item" data-category="portrait"
+         data-full="images/tooplate-exhibit-05.jpg"
+         data-title="Sunday Window"
+         data-meta="Amsterdam · 2024">
+
+      <img
+        src="hairdressing .jpg"
+        width="600"
+        height="900"
+        alt="A quiet portrait by a Sunday morning window"
+        class="gallery__image"
+        loading="lazy"
+      />
+
+      <div class="gallery__caption">
+        <span class="gallery__caption-title">Call to booking</span>
+        <span class="gallery__caption-meta">Hair stylist with real time location service and payment integration system build in</span>
+      </div>
+
+      <div class="gallery__expand-icon" aria-hidden="true">
+        <svg viewBox="0 0 12 12" stroke-width="1.5"><path d="M1 4V1h3M8 1h3v3M11 8v3H8M4 11H1V8"/></svg>
+      </div>
+
+    </div><!-- /PHOTO 5 -->
+
+
+    
+    
+
+   
+
+  </main><!-- /GALLERY -->
+
+
+  <!-- ═══════════════════════════════════════════════════════════════
+       LIGHTBOX  —  "Lightroom Mode"
+       This element is controlled by JavaScript below.
+       You do not need to edit this HTML.
+       ═══════════════════════════════════════════════════════════════ -->
+  
+  <!-- ═══════════════════════════════════════════════════════════════
+       FOOTER
+       ═══════════════════════════════════════════════════════════════ -->
+  <footer class="site-footer">
+
+    <div>
+      <!-- ↓ EDIT: Replace with your name / studio -->
+      <p class="footer__brand">David<span>Dev</span></p>
+      <p class="footer__credit">
+        Experienced in interactive platforms, from video streaming  catalogs to e-commerce website <a href="./cv.docx" download="Daviddev circullum vitae"  target="_blank" >Download CV</a>.<br>
+        
+      </p>
+    </div>
+
+    <!-- ↓ EDIT: Update links to match your site pages -->
+    <ul class="footer__nav">
+      <li><a href="index.html">Gallery</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+
+  </footer>
+
+
+  <!-- ═══════════════════════════════════════════════════════════════
+       JAVASCRIPT  —  Lightroom Mode + Filter
+       You do not need to edit this block.
+       ═══════════════════════════════════════════════════════════════ -->
+  <script src="tooplate-exhibit-script.js"></script>
+
+</body>
+</html>
